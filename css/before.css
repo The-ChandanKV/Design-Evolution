@@ -1,0 +1,47 @@
+:root {
+  font: 16px/1.6 system-ui, sans-serif;
+  color: #172536;
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+.site-header { background: #122d4d; color: #fff; }
+.nav, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.nav { min-height: 4rem; }
+.brand { font-weight: 750; font-size: 1.2rem; }
+.nav a, .site-footer a { color: inherit; }
+.nav a { text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.nav ul { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; list-style: none; padding: 0; margin: 0; }
+.menu-toggle { font: inherit; border: 1px solid #a9bad0; border-radius: .25rem; background: transparent; color: white; padding: .3rem .6rem; }
+.hero { padding: 5rem 0; background: #e8f1fe; text-align: center; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: clamp(3rem, 7vw, 4.5rem); margin: .25rem 0; }
+h2 { font-size: 1.85rem; margin: 0 0 1rem; }
+h3 { font-size: 1.12rem; margin: 0 0 .5rem; }
+.event-type { font-weight: 700; color: #19558e; }
+.tagline { font-size: 1.35rem; margin: .25rem 0 1rem; }
+.institution, .location { margin: 0; }
+.section { padding: 3rem 0; }
+.alternate { background: #f4f7fb; }
+.section p { max-width: 65ch; }
+.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 0; margin: 0; list-style: none; }
+.highlights li { background: white; border: 1px solid #dee5ee; border-radius: .5rem; padding: 1rem; }
+.highlights p { margin: 0; }
+.categories, .guidelines { padding-inline-start: 1.5rem; }
+.categories li, .guidelines li { margin-block: .35rem; }
+.registration { background: #e8f1fe; }
+.button { display: inline-block; padding: .65rem 1rem; margin-top: .9rem; border-radius: .35rem; color: white; background: #165493; text-decoration: none; font-weight: 650; }
+.button:hover { background: #103d6b; }
+.site-footer { background: #122d4d; color: white; padding: 1rem 0; }
+.nav [hidden] { display: none; }
+
+@media (max-width: 44rem) {
+  .nav { flex-wrap: wrap; padding-block: .75rem; }
+  .nav ul { width: 100%; padding-bottom: .5rem; }
+  .hero { padding: 3.5rem 0; }
+  .highlights { grid-template-columns: 1fr; }
+  .footer-inner { align-items: flex-start; flex-direction: column; gap: .25rem; }
+}
